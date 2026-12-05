@@ -1,0 +1,37 @@
+# ASI scripts observed in ScriptHookRDR2.log during the
+# 2026-11-21 no-Herbalist baseline session (ScriptHook V2, log
+# identifies itself as "Version: 1.9 Tester", build 16 Jul 2024).
+# Paths have been stripped. Order is the order ScriptHook started
+# the threads. stagecoaches_restored.asi registers two threads.
+#
+# This is a record of one session, not a redistributable package.
+
+1899EconomyOverhaul.asi
+AmbientRandomEvents.asi
+AutoGreet1.1.asi
+CampAnywhere.asi
+ci_player_components.asi
+ci_player_outfits.asi
+ci_player_weapons.asi
+Companion.asi
+ConsistentTimeflow.asi
+CutDialogueRestorationandEnhancement2.1.asi
+epilogue_hair.asi
+FirstPersonWalkFix.asi
+Injury.asi
+JobsBase.asi
+JobsRe.asi
+Needs.asi
+Rampage.asi
+stagecoaches_restored.asi
+
+# Also present in the game folder and loaded by the ASI loader,
+# but not started as a ScriptHook script thread in that log:
+#   vfs.asi          (Lenny's Mod Loader)
+#   dinput8.dll      (Ultimate ASI Loader 10.0.2)
+#   ScriptHookRDR2.dll
+#
+# Lua Manager also starts two internal threads
+# (QueueTick, GeneralTick). ScriptHook logs
+# "Failed to find any scripts in the folder: scripts/" — treated
+# as normal in this build.

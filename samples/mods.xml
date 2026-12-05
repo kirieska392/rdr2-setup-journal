@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModsManager>
+  <Mods>
+    <Mod folder="companion_system">
+      <Name>Companion System Relationship Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Unknown error FFFFFFFF Fix">
+      <Name>Unknown error FFFFFFFF Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Catalogue Improvements">
+      <Name>Catalogue Improvements</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Online Content Unlocker">
+      <Name>Online Content Unlocker</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="1899 Economy Overhaul">
+      <Name>1899 Economy Overhaul</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Immersive Scenarios">
+      <Name>Immersive Scenarios</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="NPC Makeover Project">
+      <Name>NPC Makeover Project</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+  </Mods>
+  <LoadOrder>
+    <Mod>companion_system</Mod>
+    <Mod>Unknown error FFFFFFFF Fix</Mod>
+    <Mod>Catalogue Improvements</Mod>
+    <Mod>Online Content Unlocker</Mod>
+    <Mod>1899 Economy Overhaul</Mod>
+    <Mod>Immersive Scenarios</Mod>
+    <Mod>NPC Makeover Project</Mod>
+  </LoadOrder>
+</ModsManager>
